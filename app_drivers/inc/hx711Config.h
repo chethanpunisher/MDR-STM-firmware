@@ -1,0 +1,12 @@
+#ifndef _HX711CONFIG_H_
+#define _HX711CONFIG_H_
+
+#define		_HX711_USE_FREERTOS		1
+#define   _HX711_DELAY_US_LOOP  4
+
+#define HX711_CLK_GPIO GPIOB
+#define HX711_CLK_PIN GPIO_PIN_3
+#define HX711_DAT_GPIO GPIOB
+#define HX711_DAT_PIN GPIO_PIN_4
+
+#endif 

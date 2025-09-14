@@ -1,0 +1,17 @@
+{
+    "files.associations": {
+        "main.h": "c",
+        "balaji_infotech_machine_controller_v1.h": "c",
+        "comm_exec.h": "c",
+        "load_cell_svc.h": "c",
+        "stdarg.h": "c",
+        "string.h": "c",
+        "cmsis_os.h": "c",
+        "usb_device.h": "c",
+        "hx711.h": "c",
+        "config.h": "c",
+        "hx711config.h": "c",
+        "rtd_temp_svc.h": "c",
+        "relay_ssr_svc.h": "c"
+    }
+}

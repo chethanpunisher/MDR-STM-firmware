@@ -1,0 +1,62 @@
+# OS-specific junk
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor/IDE settings
+.vscode/
+.idea/
+*.code-workspace
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+python/env/
+
+# Build directories and generator files (CMake/Ninja)
+build/
+build-*/
+**/CMakeFiles/
+**/CMakeCache.txt
+**/cmake_install.cmake
+**/rules.ninja
+**/build.ninja
+**/*.ninja_deps
+**/*.ninja_log
+
+# STM32/ARM build artifacts
+**/*.o
+**/*.obj
+**/*.d
+**/*.lst
+**/*.list
+**/*.map
+**/*.bin
+**/*.hex
+**/*.elf
+**/*.axf
+**/*.s19
+**/*.srec
+
+# Logs and temporary files
+*.log
+*.bak
+*.tmp
+*.swp
+*.swo
+
+# Keil/IAR (if present)
+*.uvoptx
+*.uvprojx
+*.dep
+*.ewd
+*.ewp
+*.eww
+*.uvguix.*
+*.uvopt
+
